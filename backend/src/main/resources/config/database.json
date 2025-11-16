@@ -1,0 +1,11 @@
+{
+  "databaseHost": "localhost",
+  "databasePort": 5432,
+  "databaseUserName": "postgres",
+  "databasePassword": "Postgres!1@2#3",
+  "databaseName": "postgres",
+  "databaseDriverName": "org.postgresql.Driver",
+  "databaseConnectionString": "jdbc:postgresql://<DATABASE_HOST>:<DATABASE_PORT>/<DATABASE_NAME>",
+  "databaseDialect": "org.hibernate.spatial.dialect.postgis.PostgisDialect",
+  "applicationName": "New Employees"
+}
